@@ -1,6 +1,7 @@
 Revision history for Plack-Middleware-Zitadel
 
 {{$NEXT}}
+    - Requires parent, which the modules use; perl ships it from 5.10.1 on.
     - Requires WWW::Zitadel 0.002.
     - Ship a LICENSE file so the distribution builds again
     - Run the test suite on GitHub Actions

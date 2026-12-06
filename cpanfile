@@ -1,4 +1,5 @@
 requires 'JSON::MaybeXS';
+requires 'parent';
 requires 'Plack';
 requires 'WWW::Zitadel', '0.002';
 
