@@ -1,6 +1,6 @@
 requires 'JSON::MaybeXS';
 requires 'Plack';
-requires 'WWW::Zitadel';
+requires 'WWW::Zitadel', '0.002';
 
 on test => sub {
     requires 'HTTP::Request::Common';
